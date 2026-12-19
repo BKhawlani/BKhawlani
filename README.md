@@ -8,18 +8,19 @@ I build end-to-end software solutions, from user interfaces and backend APIs to 
 
 ### Foodcom — Corporate Web & Management Platform
 
-A multilingual corporate website and management platform for a catering company, combining a public-facing website, an administration portal, an applicant tracking system (ATS), and content management (CMS).
+A multilingual corporate website and management platform for a catering company, combining a public-facing website, an administration portal, an AI-assisted applicant tracking system (ATS), and a custom content management system (CMS) currently under development.
 
 **My role:** System architecture, UI/UX, full-stack development, AI integration, database design, and cloud deployment.
 
 - Multilingual website in Arabic, English, Turkish, and Indonesian
-- Recruitment workflows and AI-assisted résumé extraction
-- Content management and role-based administration
-- Containerized backend services and cloud infrastructure
+- Recruitment workflows and asynchronous AI-assisted résumé extraction with Gemini and NVIDIA AI
+- Role-based administration, secure document storage, and audit logging
+- Custom CMS with multilingual editing, media management, and previews (in development)
+- Modular FastAPI backend, background worker, and containerized AWS deployment
 
 **Stack:** Astro · React · TypeScript · Python · FastAPI · PostgreSQL · Docker · Nginx · AWS · Cloudflare
 
-[Visit the website](https://foodcom.engbashar.com)
+[View production repository and architecture](https://github.com/BKhawlani/foodcom_production) · [Visit the website](https://foodcom.engbashar.com)
 
 ### Rent4U — Car Rental Mobile Application
 
