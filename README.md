@@ -1,75 +1,59 @@
-# 👋 Hi, I'm Bashar Alkhawlani
+# Bashar Alkhawlani
 
-🎓 Computer Engineering   
-🤖 AI • Computer Vision • Machine Learning  
-📍 Turkey
+**Software Engineer | Full-Stack Development · Mobile Applications · AI Integration**
 
----
+I build end-to-end software solutions, from user interfaces and backend APIs to databases, AI-powered workflows, and cloud deployment. I enjoy translating real-world business requirements into practical, maintainable applications.
 
-## 🧠 About Me
-I am a Computer Engineer  with a strong interest in **Artificial Intelligence**, **Computer Vision**, and **Machine Learning**.  
-I enjoy building **end-to-end systems** that combine software, AI models, and real-world hardware integration.
+## Featured Projects
 
-My focus is on developing **practical, low-cost, and scalable intelligent systems**, especially in areas such as real-time vision, embedded systems, and applied machine learning.
+### Foodcom — Corporate Web & Management Platform
 
----
+A multilingual corporate website and management platform for a catering company, combining a public-facing website, an administration portal, an applicant tracking system (ATS), and content management (CMS).
 
-## 🚀 Featured Projects
+**My role:** System architecture, UI/UX, full-stack development, AI integration, database design, and cloud deployment.
 
-### 🚁 Real-Time Drone Detection & Physical Alert System
-- YOLO-based real-time drone detection
-- ESP32 integration with physical alarm
-- MQTT communication
-- Focus on low-cost deployment
+- Multilingual website in Arabic, English, Turkish, and Indonesian
+- Recruitment workflows and AI-assisted résumé extraction
+- Content management and role-based administration
+- Containerized backend services and cloud infrastructure
 
-🔗 Repository:  
-`github.com/BKhawlani/drone-detection-system`
+**Stack:** Astro · React · TypeScript · Python · FastAPI · PostgreSQL · Docker · Nginx · AWS · Cloudflare
 
----
+[Visit the website](https://foodcom.engbashar.com)
 
-### 😴 Driver Drowsiness Detection System
-- Real-time eye and yawning analysis
-- MediaPipe facial landmarks
-- ESP32-based alert system
-- Computer vision for road safety
+### Rent4U — Car Rental Mobile Application
 
-🔗 Repository:  
-`github.com/BKhawlani/drowsiness-detection-system`
+A Flutter mobile application for discovering vehicles, managing customer accounts, and creating rental bookings.
 
----
+**My role:** UI/UX, Flutter development, Firebase integration, and REST API integration.
 
-### 📩 Spam SMS Classification
-- NLP-based spam detection
-- TF-IDF feature extraction
-- SVM & Naive Bayes models
-- Machine learning deployment
+- Vehicle catalog, search, favorites, and vehicle details
+- Rental booking and account management workflows
+- Firebase authentication, Firestore, and multilingual UI
 
-🔗 Repository:  
-`github.com/BKhawlani/spam-mail-classification`
+**Stack:** Flutter · Dart · Firebase · REST API · Google Maps
 
----
+[View project and application screenshots](https://github.com/BKhawlani/Rental-Car-Mobile-App-RENT4U)
 
-## 🛠️ Skills & Technologies
+## Technical Expertise
 
-- **Languages:** Python, C/C++, Embedded C
-- **AI / ML:** YOLO, OpenCV, MediaPipe, Scikit-learn, PyTorch
-- **Embedded Systems:** ESP32, MQTT
-- **Tools:** Git, GitHub, Linux
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Astro, TypeScript, JavaScript, HTML, CSS |
+| Backend | Python, FastAPI, Node.js, Express, REST APIs |
+| Data | PostgreSQL, SQLite, Firebase / Firestore |
+| Mobile | Flutter, Dart |
+| AI & Computer Vision | LLM integration, YOLO, OpenCV, MediaPipe, Scikit-learn, PyTorch |
+| Infrastructure | AWS EC2, Docker, Nginx, Cloudflare, Linux, Git |
+| Embedded Systems | C/C++, ESP32, MQTT |
 
----
+## Other Projects
 
-## 🎯 Goals
-- Develop intelligent real-time systems
-- Combine AI with embedded hardware
-- Contribute to open-source AI projects
-- Build solutions with real-world impact
+- [KolayRandevu](https://github.com/BKhawlani/KolayRandevu) — Full-stack appointment management application.
+- [Drone Detection System](https://github.com/BKhawlani/drone-detection-system) — Real-time computer vision and IoT alert prototype.
+- [Driver Drowsiness Detection](https://github.com/BKhawlani/driver-drowsiness-detection) — Computer vision and embedded safety prototype.
+- [Spam Mail Classification](https://github.com/BKhawlani/spam-mail-classification) — NLP and machine learning classification.
 
----
+## Connect
 
-## 📫 Contact
-- GitHub: https://github.com/BKhawlani
-- linkedin : https://www.linkedin.com/in/bashar-alkhawlani-179062318/
-
----
-
-⭐ Feel free to explore my repositories and projects.
+[LinkedIn](https://www.linkedin.com/in/bashar-alkhawlani-179062318/) · [GitHub](https://github.com/BKhawlani)
